@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="126" viewBox="0 0 418 126" role="img" aria-label="Twig Blade: Pixel art samurai sandbox for the browser. Dig, mine and forge a real katana." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x=".5" y=".5" width="417" height="125" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="20" y="36" fill="#1f2328" font-size="17" font-weight="600">Twig Blade</text>
+<text x="20" y="62" fill="#59636e" font-size="14">Pixel art samurai sandbox for the browser.</text><text x="20" y="83" fill="#59636e" font-size="14">Dig, mine and forge a real katana.</text>
+<circle cx="26" cy="106" r="5.5" fill="#f1e05a"/><text x="39" y="110.5" fill="#59636e" font-size="12.5">JavaScript</text>
+</svg>

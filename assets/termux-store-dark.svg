@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="126" viewBox="0 0 418 126" role="img" aria-label="Termux Store: Native graphical app store for Termux X11 on Android." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x=".5" y=".5" width="417" height="125" rx="12" fill="#0f141b" stroke="#30363d"/>
+<text x="20" y="36" fill="#f0f6fc" font-size="17" font-weight="600">Termux Store</text>
+<text x="20" y="62" fill="#9198a1" font-size="14">Native graphical app store for Termux X11</text><text x="20" y="83" fill="#9198a1" font-size="14">on Android.</text>
+<circle cx="26" cy="106" r="5.5" fill="#3572A5"/><text x="39" y="110.5" fill="#9198a1" font-size="12.5">Python</text>
+</svg>
